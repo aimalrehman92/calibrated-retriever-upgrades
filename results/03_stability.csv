@@ -1,0 +1,9 @@
+Dataset,Retriever,Mean risk %,Above 5 of 30
+hotpotqa,promptriever,4.952287110458239,11
+hotpotqa,repllama,4.865912742951426,12
+msmarco,dense-gemma,4.890428604104778,11
+msmarco,dense-jinav5,4.944024236453791,16
+msmarco,dense-sbert,4.7633764093886874,12
+msmarco,splade,5.003398722114258,13
+nq,promptriever,5.080396953824953,15
+nq,repllama,5.11886429686206,16
